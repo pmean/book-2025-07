@@ -2,9 +2,19 @@
 
 This chapter is based on webpages I wrote in 2002, 2005, and 2008.
 
+A questionnaire is a series of questions that is presented on paper, or on a computer screen, or orally through an interview. You will often see the word "questionnaire" and the word "survey" used interchangably. There is a distinction. A questionnaire is the physical piece of paper (if it is a paper questionnaire) or whatever representation of that physical piece of paper might be. A survey is a process of collecting and storing information from those patients. In addition to the questionnaire itself, the survey encompasses the process of selecting participants, collecting their information, and storing that information. Use "questionnaire" when your focus is on the form itself and "survey" when you want to describe the process more broadly.
+
+A case report form is similar to a questionnaire, but it refers to an internal document used primarily in clinical trials to collect in one location all the information relevant to that clinical trial. So information in a case report form might (or might not) include information from a questionnaire, but it might also include information from physical exams, diagnostic tests, prescribed medications, adverse event reports, etc.
+
 ## Step 1. Brainstorm a long list and then prune back
 
-Insert text.
+Your questionnaire could capture a lot of interesting information. This could be demographic information about the person you are studying (such as their age and gender). It could be their attitudes and/or their perceptions. It could be their recollection of past events that might be relevant to your research.
+
+It's best to brainstorm a long list. Think of anything and everything that might help you answer your research questions. It's okay to be expansive at this point. Leave no stone unturned.
+
+But then you need to prune back. There's a cost associated with asking for too much information. It is not just the time you spend with data entry and data analysis. It is the time that your research participants will spend. 
+
+Don't ask your patients for information that you could get just as easily from their medical records. Don't ask for things that are repetitive or redundant.
 
 ## Step 2. Get opinions from content experts
 
@@ -20,15 +30,23 @@ Open ended questions.
 
 ## Bibliography
 
+Bellary S, Krishnankutty B, Latha MS. Basics of case report form designing in clinical research. Perspect Clin Res. 2014 Oct;5(4):159-66. doi: [10.4103/2229-3485.140555][ref07-bellary-2014].
+
 Boynton PM, Greenhalgh T. Selecting, designing, and developing your questionnaire. Bmj 2004: 328(7451); 1312-5. doi: [10.1136/bmj.328.7451.1312][ref07-boynton-2004]
+
+Setia MS. Methodology Series Module 8: Designing Questionnaires and Clinical Record Forms. Indian J Dermatol. 2017 Mar-Apr;62(2):130-134. doi: [10.4103/ijd.IJD_76_17][ref07-setia-2017].
+
+“Any other comments?” Open questions on questionnaires - a bane or a bonus to research? O’Cathain A, Thomas KJ. BMC Med Res Methodol 2004: 4(1); 25.
 
 Simon SD. So you want to write a questionnaire. PMean blog, 2002-07-12. Available in [html format][ref07-simon-2002].
 
-Simon SD. Open-ended questions on a survey. PMean blog, 2005-03-25. Available in [html format][ref07-simon-2005].
+Simon SD. Open-ended questions on a survey. PMean blog, 2005-03-25. Available in [html format][ref05-simon-2005].
 
 Simon SD. How to design a new survey. PMean blog, 2008-10-28. Available in [html format][ref07-simon-2008].
 
-[ref07-boynton-2004]:  https://doi.org/10.1136/bmj.328.7451.1312
+[ref07-bellary-2014]: https://doi.org/10.4103/2229-3485.140555
+[ref07-boynton-2004]: https://doi.org/10.1136/bmj.328.7451.1312
+[ref07-setia-2017]: https://doi.org/10.4103/ijd.IJD_76_17
 
 [ref07-simon-2002]: http://pmean.com/posts/steps-in-writing-questionnaire/
 [ref07-simon-2005]: http://pmean.com/posts/open-ended-questions/

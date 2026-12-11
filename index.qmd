@@ -2,6 +2,8 @@
 
 While this book is in progress, I will use the section of the preface to track my activity (or lack of activity). When the book is complete, the first section drops and I revert to a normal preface.
 
+On **2026-12-11**, I wrapped up the first draft of chapter 20 (writing a results section). I started work on chapter 7 (designing your questionnaire). I added about 600 words to chapter 10 and about 400 words to chapter 7, for a total added word count of about one thousand. The book now has slightly more than 30 thousand words.
+
 On **2026-10-30***, I added some more text to chapter 20 (writing a results section) and put in a few references. The word count is now over 29 thousand.
 
 On **2026-10-23**, I added section heads to chapter 20 (writing a results section) and added paragraphs to the second and third sections. Only 400 words total, but it pushes the total word count to closer to 29,000 words. 

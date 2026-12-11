@@ -32,15 +32,61 @@ Once you have a nice description of your patients, start to lay out the findings
 
 If you only have a few numeric summaries, a simple listing in the text works well. Include words that indicate size or magnitude. Try to avoid any recommendations. These are best reserved for the discussion section.
 
-Do not present many numerical summaries in your text. It makes your writing dense and difficult to read.
+Do not present many numerical summaries in your text. It makes your writing dense and difficult to read. The numbers you do present in your text need to be rounded aggressively. Don't report 42.89. No one cares on bit about the 9 and they don't really need the 8 either. Report 43 instead. As a general rule, the numeric values in your text should have only two signicant digits. You might make an exception when your number is close to a power of 10. So 10.3 and 99.6 are fine. Never display the fourth significant digit. It really hurts your readability.
 
-## The fly in the ointment:
+Tables are fine if you have a lot of numerical summaries. Round aggressively here as well. Try to arrange your table so that the interesting comparisons are in close proximity. Ideally, stacking the key comparisons in a column
 
-Add text.
+42
+56
+21
+
+rather than in a row
+
+42 56 21
+ 
+and if you can sort the table so that the numbers descend from large to small,  
+
+56
+42
+21
+
+all the better. Your eye tends to scan more accurately up and down and a change in the magnitude of the data is easier to spot
+
+105
+ 92
+ 87
+ 
+because of the alignment.
+
+Try to avoid very wide tables, especially tables that require printing in a landscape rather than portrait orientation. A tall table, even one that spans several pages is almost always preferred to a wide table.
+
+You may find that certain constraints keep you from aligning the data as described above. Do the best you can.
+
+A graphical summary is also helpful when you have a lot of numerical summaries. Some researchers like to sneak numbers onto the graphical summary with tricks like placing the height of a bar in numbers on top of the bar. To me this is the worst of both worlds. The numbers hamper the ability to visualize the graphical trend and the placement of numbers are varying heights hampers the ability to compare the numbers.
+
+## The fly in the ointment: Accessibility for images
+
+Many publishers are insisting that you meet accessibility standards. This is a legal requirement through a variety of laws: most notably the Americans With Disability Act and European Accessibility Act. You will have to address this with the electronically published file that your journal displays.
+
+There are several important accessibility issues. You might need help with text using a screen reader if you have limited or no vision. If your publication includes audio or video (less common), then you might need to have captions and/or transcripts. But one of the trickiest issues is the accessibility help that you might need with data visualizations, the fancy word for graphs.
+
+Describing the graph starts with the type of graph. Is it a line chart, scatterplot, bar chart, pie chart, or something else? Then describe the X and Y axes: not just what the variable is but what its range is. If an axis has categories rather than numbers, list each category in order. 
+
+Describe the general pattern. Is there an obvious trend? For a scatterplot, do the points tend to cluster in some corner of your graph? Some plots, notably bar charts represent a limited number of data values. If so, you could list the data values. Note any unusual or outlying values. 
+
+All of this is good, but also remember not to repeat anything that already appears in your text.
 
 ## Bibliography
 
+Behler, Anne C. and Glenn Koelling. "Journal Content Accessibility: Considerations and Best Practices." portal: Libraries and the Academy, vol. 24 no. 4, 2024, p. 679-687. Project MUSE, doi: [10.1353/pla.2024.a938737][ref-behler-2024].
+
+[ref-behler-2024]: https://dx.doi.org/10.1353/pla.2024.a938737
+
+Also see https://preprint.press.jhu.edu/portal/sites/default/files/02_24.4editorial_0.pdf
+
 Bahadoran Z, Mirmiran P, Zadeh-Vakili A, Hosseinpanah F, Ghasemi A. The Principles of Biomedical Scientific Writing: Results. Int J Endocrinol Metab. 2019 Apr 24;17(2):e92113. doi: [10.5812/ijem.92113][ref20-bahadoran-2019]. PMID: 31372173; PMCID: PMC6635678.
+
+A.S.C. Ehrenberg. The Problem of Numeracy. The American Statistician. 1981 (May), 35(2), 67-71.
 
 Hsu LM. Random sampling, randomization, and equivalence of contrasted groups in psychotherapy outcome research. J Consult Clin Psychol. 1989 Feb;57(1):131-7. doi: [10.1037//0022-006x.57.1.131][ref20-hsu-1989]. PMID: 2647799.
 
